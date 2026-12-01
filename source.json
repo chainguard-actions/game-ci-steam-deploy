@@ -1,6 +1,16 @@
 {
   "owner": "game-ci",
   "repo": "steam-deploy",
-  "version": "",
-  "url": "https://github.com/game-ci/steam-deploy"
+  "version": "v3.3.1",
+  "commit_sha": "71da67d5c633aeb43b9a646eff88276f49446594",
+  "url": "https://github.com/game-ci/steam-deploy",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/game-ci/steam-deploy/v3.3.1/sha256-d7959c0dff01299a4f973da7e85b86fa49a9b41e2c1027e83deb81dc86a322fa.tar.gz",
+    "sha256": "d7959c0dff01299a4f973da7e85b86fa49a9b41e2c1027e83deb81dc86a322fa",
+    "size_bytes": 1396852
+  }
 }
